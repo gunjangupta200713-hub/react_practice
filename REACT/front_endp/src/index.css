@@ -1,0 +1,15 @@
+h1 {
+size: 15cm;
+text-align: center;
+color: antiquewhite;
+}
+h2 {
+  size:100cap;
+  text-align: center;
+  color: aqua;
+}
+div{
+  background-color: black;
+  text-align:left;
+  color: blueviolet;
+}
