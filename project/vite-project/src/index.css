@@ -1,0 +1,86 @@
+*{
+  margin: 0px;
+  padding:0px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.parent{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-content: flex-start;
+  padding: 30px;
+
+ 
+}
+html,body{
+  height:100%;
+  width:100%;
+}
+.parent{
+  height:100%;
+  width:100%;
+  background-color:#111;
+margin:0px;
+padding: 10px;
+}
+.card{
+  height:300px;
+  width:300px;
+  background-color: aqua;
+  border-radius: 30px; 
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+ .card .top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+   
+ }
+ .top img{
+height: 40px;
+width:30 px;
+border-radius: 50%;
+box-sizing: border-box;
+border: 1px solid #dadada;
+padding: 1px;
+ } 
+ .top button{
+  display: flex;
+  align-items: center;
+   
+
+ }
+ .bottom{
+  display:flex;
+  align-items: center;
+   justify-content: space-between;
+   border-top: 1px solid #dadada;
+   padding:10px 3px; 
+ }
+ .center h3{
+ display:felx;
+justify-content: space-between;
+font-size: 20px;
+ }
+ .center h3 span{
+  font-size: 10px;
+  text-align: center;
+  size: 3px;
+ }
+ .center h2{
+  font-size: 19px;
+  font-weight: 100;
+ }
+ .center div{
+  display: flex;
+ 
+ }
+ .center div h4{
+  font-size:10px;
+  padding-right:30px;
+  padding-top: 3px;
+ }

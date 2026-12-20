@@ -1,0 +1,28 @@
+h1 {
+size: 15cm;
+text-align: center;
+color: antiquewhite;
+}
+h2 {
+  size:100cap;
+  text-align: center;
+  color: aqua;
+}
+
+.card{
+  margin: 10px;
+  max-width: 8px;
+  padding: 100px;
+  background-color: aqua;
+  display:flex;
+  gap:20px;
+}
+.card {
+width: 100px;
+  
+}
+.card img{
+  height: 100px;
+  width : 300px;
+ object-fit: cover;
+}
